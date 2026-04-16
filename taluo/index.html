@@ -1024,6 +1024,12 @@
     const TAROT_CARDS = [...MAJOR_ARCANA.map(c => ({ arcana: "major", ...c })), ...MINOR_ARCANA];
 
     const CARD_IMAGES = {
+      "愚人": "cards/fool.png",
+      "魔术师": "cards/magician.png",
+      "女祭司": "cards/high-priestess.png",
+      "女皇": "cards/empress.png",
+      "皇帝": "cards/emperor.png",
+      "教皇": "cards/hierophant.png",
       "正义": "cards/justice.png",
     };
     function getCardImage(card) { return CARD_IMAGES[card.name] || null; }
